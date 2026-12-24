@@ -13,7 +13,7 @@ One-page site for Brown Bow webbing safety nets. Everything is in `index.html`; 
 - [x] Quote form opens an email to ephluent@gmail.com in the visitor's email app.
 - [ ] Optional: use a form service so requests send without an email app.
 - [ ] Confirm SN and HW sizes and numbering.
-- [ ] Add test figures from the SN and HW certificate.
+- [ ] Test SN nets and HW rail kits, then add load ratings and any OSHA statement the results support.
 - [ ] Get tested ratings for the 60 proposed catalog models, or keep them marked as proposed.
 - [ ] Have a safety professional review the OSHA wording.
 - [ ] Confirm ownership of brownbow.com and check the trademark.
