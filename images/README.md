@@ -16,6 +16,7 @@ Upload a photo here with the exact file name below. It replaces the placeholder 
 | `pit.jpg` | Sliding service pit net |
 | `mhl.jpg` | Round manhole net |
 | `dck.jpg` | Dock barrier |
+| `wdn.jpg` | Wall-mount dock net |
 | `rht.jpg` | Roof hatch net |
 | `sky.jpg` | Skylight net |
 | `mar.jpg` | Marine hatch net |
