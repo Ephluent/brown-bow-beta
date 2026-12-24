@@ -10,7 +10,8 @@ One-page site for Brown Bow webbing safety nets. Everything is in `index.html`; 
 
 ## Before launch
 
-- [ ] Connect the quote form to an inbox. It only prepares text to copy now.
+- [x] Quote form opens an email to ephluent@gmail.com in the visitor's email app.
+- [ ] Optional: use a form service so requests send without an email app.
 - [ ] Confirm SN and HW sizes and numbering.
 - [ ] Add test figures from the SN and HW certificate.
 - [ ] Get tested ratings for the 60 proposed catalog models, or keep them marked as proposed.
