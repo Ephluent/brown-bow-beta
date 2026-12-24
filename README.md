@@ -14,7 +14,7 @@ Add photos to the `images` folder. File names are listed in `images/README.md`.
 
 ## Before launch
 
-- [ ] Replace the placeholder drawings with product photos.
+- [ ] Replace the AI concept images and drawings with real product photos.
 - [x] Quote form opens an email to ephluent@gmail.com in the visitor's email app.
 - [ ] Optional: use a form service so requests send without an email app.
 - [ ] Confirm SN and HW sizes and numbering.

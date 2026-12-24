@@ -1,6 +1,6 @@
 # Product photos
 
-Upload a photo here with the exact file name below. It replaces the drawing on the site by itself. Until then, the drawing stays.
+Upload a photo here with the exact file name below. It replaces the placeholder on the site by itself. Until then, the site shows the AI concept image in `concept`, or a drawing if there is none. Do not put real photos in `concept`: everything there is labeled "AI concept image".
 
 - Use `.jpg` files with lowercase names. iPhone HEIC and PNG files need converting first.
 - Use landscape photos about 1600 px wide and under 500 KB.
