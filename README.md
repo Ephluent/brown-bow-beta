@@ -23,5 +23,6 @@ Add photos to the `images` folder. File names are listed in `images/README.md`.
 - [ ] Test SN nets and HW rail kits, then add load ratings and any OSHA statement the results support.
 - [ ] Get tested ratings for the 68 proposed catalog models, or keep them marked as proposed.
 - [ ] Have a safety professional review the OSHA wording.
+- [ ] Do a trademark search on "Safety you can see" before using it as a tagline.
 - [ ] Confirm ownership of brownbow.com and check the trademark.
 - [ ] Remove the beta banner and the `noindex` tag in `index.html`, `contact.html` and `oem.html`.
