@@ -10,13 +10,13 @@ Upload a photo here with the exact file name below. It replaces the placeholder 
 | File name | Picture |
 | --- | --- |
 | `hero.jpg` | Top of the page |
-| `dock-net.jpg` | Dock nets |
+| `dock-net.jpg` | Truck dock nets |
 | `hatch-net.jpg` | Hatch nets |
 | `rail-kit.jpg` | Bolt-on rail kits |
 | `pit.jpg` | Sliding service pit net |
 | `mhl.jpg` | Round manhole net |
-| `dck.jpg` | Dock barrier |
-| `wdn.jpg` | Wall-mount dock net |
+| `dck.jpg` | Truck dock barrier |
+| `wdn.jpg` | Wall-mount truck dock net |
 | `rht.jpg` | Roof hatch net |
 | `sky.jpg` | Skylight net |
 | `mar.jpg` | Marine hatch net |
