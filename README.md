@@ -1,6 +1,6 @@
 # Brown Bow beta site
 
-One-page site for Brown Bow webbing safety nets. Everything is in `index.html`; there is no build step.
+Site for Brown Bow webbing safety nets. The main page is `index.html` and the contact page is `contact.html`; there is no build step.
 
 ## Publish with GitHub Pages
 
@@ -17,4 +17,4 @@ One-page site for Brown Bow webbing safety nets. Everything is in `index.html`; 
 - [ ] Get tested ratings for the 60 proposed catalog models, or keep them marked as proposed.
 - [ ] Have a safety professional review the OSHA wording.
 - [ ] Confirm ownership of brownbow.com and check the trademark.
-- [ ] Remove the beta banner and the `noindex` tag in `index.html`.
+- [ ] Remove the beta banner and the `noindex` tag in `index.html` and `contact.html`.
