@@ -8,8 +8,13 @@ Site for Brown Bow webbing safety nets. The main page is `index.html` and the co
 2. Under Build and deployment, choose Deploy from a branch.
 3. Choose the `main` branch and the `/ (root)` folder, then save.
 
+## Product photos
+
+Add photos to the `images` folder. File names are listed in `images/README.md`.
+
 ## Before launch
 
+- [ ] Replace the placeholder drawings with product photos.
 - [x] Quote form opens an email to ephluent@gmail.com in the visitor's email app.
 - [ ] Optional: use a form service so requests send without an email app.
 - [ ] Confirm SN and HW sizes and numbering.
