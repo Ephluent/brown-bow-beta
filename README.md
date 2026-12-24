@@ -17,7 +17,8 @@ Add photos to the `images` folder. File names are listed in `images/README.md`.
 - [ ] Replace the AI concept images and drawings with real product photos.
 - [x] Quote form opens an email to ephluent@gmail.com in the visitor's email app.
 - [ ] Optional: use a form service so requests send without an email app.
-- [ ] Confirm SN and HW sizes and numbering.
+- [ ] Confirm SN, SNM and HW sizes and numbering.
+- [ ] Agree the SNM mount design with each hatch manufacturer, then test it.
 - [ ] Test SN nets and HW rail kits, then add load ratings and any OSHA statement the results support.
 - [ ] Get tested ratings for the 68 proposed catalog models, or keep them marked as proposed.
 - [ ] Have a safety professional review the OSHA wording.
